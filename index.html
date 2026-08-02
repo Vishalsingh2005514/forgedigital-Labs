@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ForgeDigital.Labs | Premium Web & Software Development Agency</title>
+<meta name="description" content="ForgeDigital.Labs builds high-performance custom websites and web applications for modern businesses.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- Aurora BG -->
+<div class="aurora">
+  <div class="aurora-blob"></div>
+  <div class="aurora-blob"></div>
+  <div class="aurora-blob"></div>
+</div>
+
+<!-- Particle Canvas -->
+<canvas id="particle-canvas"></canvas>
+
+<!-- ══ NAVBAR ══════════════════════════════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo-text">
+      <div class="logo-icon"><div class="logo-icon-inner">F</div></div>
+      ForgeDigital<span style="color:#3b82f6">.</span><span style="color:#a78bfa">Labs</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#process">Our Process</a></li>
+      <li><a href="#inquiry" class="nav-cta">Get Started</a></li>
+    </ul>
+    <button id="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+  </div>
+  <div id="mobile-menu">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#services" class="mobile-link">Services</a>
+    <a href="#process" class="mobile-link">Our Process</a>
+    <a href="#inquiry" class="mobile-link nav-cta" style="display:inline-block;margin-top:.75rem">Get Started</a>
+  </div>
+</nav>
+
+<!-- ══ HERO ═════════════════════════════════════════════════════════════════ -->
+<section id="home">
+  <div class="container">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div class="reveal">
+        <div class="hero-badge"><span class="dot"></span>Next-Gen Software Studio</div>
+        <h1 class="hero-title">
+          We Build Your <span class="gradient-text">Websites</span>
+        </h1>
+        <p class="hero-subtitle">ForgeDigital.Labs engineers world-class custom websites and web applications — built for performance, scale, and business growth.</p>
+        <div class="hero-btns">
+          <a href="#inquiry" class="btn-primary"><i class="fa-solid fa-paper-plane"></i> Start A Project</a>
+          <a href="#services" class="btn-outline"><i class="fa-solid fa-code"></i> Our Services</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="stat-num" data-count="50">0</div><div class="stat-label">Projects Delivered</div></div>
+          <div><div class="stat-num" data-count="100">0</div><div class="stat-label">% Custom Built</div></div>
+          <div><div class="stat-num">24/7</div><div class="stat-label">Dedicated Support</div></div>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="grad-border">
+          <div class="grad-border-inner hero-card">
+            <div class="flex items-center gap-2 mb-5 pb-4" style="border-bottom:1px solid rgba(255,255,255,.06)">
+              <div style="width:10px;height:10px;border-radius:50%;background:#ef4444;opacity:.8"></div>
+              <div style="width:10px;height:10px;border-radius:50%;background:#f59e0b;opacity:.8"></div>
+              <div style="width:10px;height:10px;border-radius:50%;background:#22c55e;opacity:.8"></div>
+              <span style="margin-left:auto;font-family:JetBrains Mono,monospace;font-size:.7rem;color:#334155">forge.config.js</span>
+            </div>
+            <img src="assets/images/hero_bg.png" alt="ForgeDigital" style="width:100%;border-radius:12px;opacity:.85;margin-bottom:1.25rem">
+            <div class="space-y-3">
+              <div class="flex items-center gap-3 p-3 rounded-xl" style="background:rgba(59,130,246,.06);border:1px solid rgba(59,130,246,.12)">
+                <div style="width:36px;height:36px;border-radius:10px;background:rgba(59,130,246,.15);display:flex;align-items:center;justify-content:center;color:#60a5fa"><i class="fa-solid fa-globe"></i></div>
+                <div><div style="font-size:.85rem;font-weight:600;color:#fff">Custom Websites</div><div style="font-size:.72rem;color:#475569">High-performance, modern design</div></div>
+                <div style="margin-left:auto;width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px #22c55e"></div>
+              </div>
+              <div class="flex items-center gap-3 p-3 rounded-xl" style="background:rgba(124,58,237,.06);border:1px solid rgba(124,58,237,.12)">
+                <div style="width:36px;height:36px;border-radius:10px;background:rgba(124,58,237,.15);display:flex;align-items:center;justify-content:center;color:#a78bfa"><i class="fa-solid fa-cubes"></i></div>
+                <div><div style="font-size:.85rem;font-weight:600;color:#fff">Web Applications</div><div style="font-size:.72rem;color:#475569">SaaS, dashboards, portals</div></div>
+                <div style="margin-left:auto;width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px #22c55e"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ABOUT ═════════════════════════════════════════════════════════════════ -->
+<section id="about" class="py-12" style="border-top:1px solid rgba(255,255,255,.04)">
+  <div class="container">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div class="reveal">
+        <div class="grad-border">
+          <div class="grad-border-inner" style="border-radius:20px;overflow:hidden">
+            <img src="assets/images/team_meeting.png" alt="ForgeDigital Studio" style="width:100%;display:block">
+          </div>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="section-tag"><span></span>About Us</div>
+        <h2 class="text-4xl font-extrabold mb-5 leading-tight">Engineering <span class="gradient-text">High-Impact</span> Digital Experiences</h2>
+        <p style="color:#64748b;line-height:1.8;margin-bottom:1.25rem">ForgeDigital.Labs is a specialized software studio focused on building premium custom websites and powerful web applications for startups and businesses ready to dominate the digital space.</p>
+        <p style="color:#475569;line-height:1.8;margin-bottom:2rem">Every project we deliver is engineered from scratch — zero templates, pure craft — with obsessive attention to performance, UX, and scalable architecture.</p>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="glow-card" style="padding:1.25rem">
+            <i class="fa-solid fa-rocket" style="color:#60a5fa;font-size:1.4rem;margin-bottom:.6rem"></i>
+            <div style="font-weight:700;color:#fff;font-size:.95rem">Agile Delivery</div>
+            <div style="font-size:.78rem;color:#475569;margin-top:.3rem">Fast sprints, on-time launches</div>
+          </div>
+          <div class="glow-card" style="padding:1.25rem">
+            <i class="fa-solid fa-gem" style="color:#a78bfa;font-size:1.4rem;margin-bottom:.6rem"></i>
+            <div style="font-weight:700;color:#fff;font-size:.95rem">Pixel Perfect</div>
+            <div style="font-size:.78rem;color:#475569;margin-top:.3rem">Premium glassmorphism UI</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══════════════════════════════════════════════════════════════ -->
+<section id="services" class="py-12" style="background:rgba(4,8,16,.6)">
+  <div class="container">
+    <div class="text-center reveal" style="max-width:680px;margin:0 auto 4rem">
+      <div class="section-tag"><span></span>What We Build</div>
+      <h2 class="text-4xl font-extrabold mb-4">Our <span class="gradient-text">Core Services</span></h2>
+      <p style="color:#64748b">We specialise in two areas — and we do them at the highest level possible.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+
+      <!-- Service 1 -->
+      <div class="glow-card reveal" style="padding:2.5rem">
+        <div class="card-icon" style="background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.2)">
+          <i class="fa-solid fa-laptop-code" style="color:#60a5fa"></i>
+        </div>
+        <h3 style="font-size:1.4rem;font-weight:800;color:#fff;margin-bottom:.75rem">Custom Website Development</h3>
+        <p style="color:#64748b;font-size:.9rem;line-height:1.75;margin-bottom:1.5rem">Bespoke corporate websites, landing pages, and business portals with ultra-fast load times, SEO optimization, and stunning dark-theme glassmorphism design.</p>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:.6rem">
+          <li style="font-size:.83rem;color:#94a3b8;display:flex;align-items:center;gap:.5rem"><i class="fa-solid fa-check" style="color:#3b82f6"></i> React / Next.js / HTML+CSS</li>
+          <li style="font-size:.83rem;color:#94a3b8;display:flex;align-items:center;gap:.5rem"><i class="fa-solid fa-check" style="color:#3b82f6"></i> Mobile Responsive & SEO Ready</li>
+          <li style="font-size:.83rem;color:#94a3b8;display:flex;align-items:center;gap:.5rem"><i class="fa-solid fa-check" style="color:#3b82f6"></i> Vercel / Netlify Deployment</li>
+        </ul>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="glow-card reveal reveal-delay-2" style="padding:2.5rem">
+        <div class="card-icon" style="background:rgba(124,58,237,.12);border:1px solid rgba(124,58,237,.2)">
+          <i class="fa-solid fa-cubes" style="color:#a78bfa"></i>
+        </div>
+        <h3 style="font-size:1.4rem;font-weight:800;color:#fff;margin-bottom:.75rem">Web Application Development</h3>
+        <p style="color:#64748b;font-size:.9rem;line-height:1.75;margin-bottom:1.5rem">Complex SaaS platforms, admin dashboards, automation portals, and data-driven web apps built for real business logic with scalable backend architecture.</p>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:.6rem">
+          <li style="font-size:.83rem;color:#94a3b8;display:flex;align-items:center;gap:.5rem"><i class="fa-solid fa-check" style="color:#7c3aed"></i> Node.js / Express / Python Backend</li>
+          <li style="font-size:.83rem;color:#94a3b8;display:flex;align-items:center;gap:.5rem"><i class="fa-solid fa-check" style="color:#7c3aed"></i> Database & API Integration</li>
+          <li style="font-size:.83rem;color:#94a3b8;display:flex;align-items:center;gap:.5rem"><i class="fa-solid fa-check" style="color:#7c3aed"></i> Auth, Dashboards & Analytics</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROCESS ═══════════════════════════════════════════════════════════════ -->
+<section id="process" class="py-12" style="border-top:1px solid rgba(255,255,255,.04)">
+  <div class="container">
+    <div class="text-center reveal" style="max-width:680px;margin:0 auto 4rem">
+      <div class="section-tag"><span></span>How We Work</div>
+      <h2 class="text-4xl font-extrabold mb-4">Our 7-Step <span class="gradient-text">Development Roadmap</span></h2>
+      <blockquote style="margin-top:1.5rem;padding:1.5rem 2rem;border-radius:16px;background:rgba(124,58,237,.06);border:1px solid rgba(124,58,237,.15);color:#94a3b8;font-style:italic;font-size:1rem;line-height:1.7">"We develop custom software, websites, dashboards, and web applications tailored to your exact business requirements."</blockquote>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-5">
+      <div class="step-card reveal"><div class="step-num">01 — DISCUSS</div><h4 style="font-weight:700;color:#fff;margin-bottom:.4rem">Requirement Discussion</h4><p style="font-size:.8rem;color:#475569">Deep dive into scope, goals, and feature roadmap.</p></div>
+      <div class="step-card reveal reveal-delay-1"><div class="step-num">02 — PLAN</div><h4 style="font-weight:700;color:#fff;margin-bottom:.4rem">Planning</h4><p style="font-size:.8rem;color:#475569">Tech stack, architecture design, milestone scheduling.</p></div>
+      <div class="step-card reveal reveal-delay-2"><div class="step-num">03 — DESIGN</div><h4 style="font-weight:700;color:#fff;margin-bottom:.4rem">UI/UX Design</h4><p style="font-size:.8rem;color:#475569">Wireframes, prototypes, and glassmorphism visual design.</p></div>
+      <div class="step-card reveal reveal-delay-3"><div class="step-num">04 — BUILD</div><h4 style="font-weight:700;color:#fff;margin-bottom:.4rem">Development</h4><p style="font-size:.8rem;color:#475569">Clean, scalable, high-performance code crafting.</p></div>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 mb-12">
+      <div class="step-card reveal"><div class="step-num">05 — TEST</div><h4 style="font-weight:700;color:#fff;margin-bottom:.4rem">QA & Testing</h4><p style="font-size:.8rem;color:#475569">Cross-device QA, security audits, speed optimization.</p></div>
+      <div class="step-card reveal reveal-delay-1"><div class="step-num">06 — LAUNCH</div><h4 style="font-weight:700;color:#fff;margin-bottom:.4rem">Delivery</h4><p style="font-size:.8rem;color:#475569">Cloud deployment to Vercel, Render, or Railway.</p></div>
+      <div class="step-card reveal reveal-delay-2"><div class="step-num">07 — SUPPORT</div><h4 style="font-weight:700;color:#fff;margin-bottom:.4rem">Ongoing Support</h4><p style="font-size:.8rem;color:#475569">Post-launch maintenance, updates & scaling.</p></div>
+    </div>
+    <div class="text-center reveal">
+      <a href="#inquiry" class="btn-primary" style="font-size:1.05rem;padding:1.1rem 2.5rem"><i class="fa-solid fa-paper-plane"></i> Start Your Project</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ WHY US ══════════════════════════════════════════════════════════════ -->
+<section class="py-10" style="background:rgba(4,8,16,.6)">
+  <div class="container">
+    <div class="text-center reveal mb-12">
+      <h2 class="text-4xl font-extrabold">Why Choose <span class="gradient-text">ForgeDigital.Labs</span>?</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="glow-card text-center reveal"><i class="fa-solid fa-code-merge" style="font-size:2rem;color:#60a5fa;margin-bottom:1rem"></i><h4 style="font-weight:700;color:#fff;margin-bottom:.5rem">100% Custom Code</h4><p style="font-size:.83rem;color:#475569">No templates. Every line written specifically for your project.</p></div>
+      <div class="glow-card text-center reveal reveal-delay-1"><i class="fa-solid fa-gauge-high" style="font-size:2rem;color:#a78bfa;margin-bottom:1rem"></i><h4 style="font-weight:700;color:#fff;margin-bottom:.5rem">Blazing Performance</h4><p style="font-size:.83rem;color:#475569">Optimized for 99+ Lighthouse scores and sub-second loads.</p></div>
+      <div class="glow-card text-center reveal reveal-delay-2"><i class="fa-solid fa-comments" style="font-size:2rem;color:#06b6d4;margin-bottom:1rem"></i><h4 style="font-weight:700;color:#fff;margin-bottom:.5rem">Direct Communication</h4><p style="font-size:.83rem;color:#475569">Transparent updates via WhatsApp & email throughout the project.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TECH STACK ══════════════════════════════════════════════════════════ -->
+<section class="py-10" style="border-top:1px solid rgba(255,255,255,.04)">
+  <div class="container">
+    <div class="text-center reveal mb-12">
+      <div class="section-tag"><span></span>Our Stack</div>
+      <h2 class="text-4xl font-extrabold">Technologies We <span class="gradient-text">Master</span></h2>
+    </div>
+    <div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-4 reveal">
+      <div class="tech-pill"><i class="fa-brands fa-react" style="color:#60a5fa"></i><span class="tech-name">React.js</span></div>
+      <div class="tech-pill"><i class="fa-brands fa-node-js" style="color:#4ade80"></i><span class="tech-name">Node.js</span></div>
+      <div class="tech-pill"><i class="fa-brands fa-python" style="color:#facc15"></i><span class="tech-name">Python</span></div>
+      <div class="tech-pill"><i class="fa-solid fa-database" style="color:#a78bfa"></i><span class="tech-name">MongoDB</span></div>
+      <div class="tech-pill"><i class="fa-brands fa-css3-alt" style="color:#38bdf8"></i><span class="tech-name">Tailwind</span></div>
+      <div class="tech-pill"><i class="fa-solid fa-cloud" style="color:#f472b6"></i><span class="tech-name">Vercel</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ INQUIRY FORM ════════════════════════════════════════════════════════ -->
+<section id="inquiry" class="py-12" style="background:rgba(4,8,16,.6)">
+  <div class="container" style="max-width:860px">
+    <div class="text-center reveal mb-12">
+      <div class="section-tag"><span></span>Let's Work Together</div>
+      <h2 class="text-4xl font-extrabold mb-3">Send Us An <span class="gradient-text">Inquiry</span></h2>
+      <p style="color:#475569">Fill out the form — we'll reach out within 2–4 hours. Emails go directly to <span style="color:#a78bfa;font-family:JetBrains Mono,monospace">foragedigital5@gmail.com</span>.</p>
+    </div>
+    <div class="form-wrap reveal">
+      <form id="inquiry-form">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
+          <div><label class="form-label">Name *</label><input type="text" name="name" required placeholder="Rahul Sharma" class="form-input"></div>
+          <div><label class="form-label">Company Name</label><input type="text" name="company" placeholder="Nexus Corp" class="form-input"></div>
+          <div><label class="form-label">Email *</label><input type="email" name="email" required placeholder="rahul@example.com" class="form-input"></div>
+          <div><label class="form-label">Phone *</label><input type="tel" name="phone" required placeholder="+91 98765 43210" class="form-input"></div>
+          <div>
+            <label class="form-label">Service Needed *</label>
+            <select name="projectType" required class="form-input form-select">
+              <option value="" disabled selected>Select a service</option>
+              <option>Custom Website Development</option>
+              <option>Web Application / SaaS</option>
+            </select>
+          </div>
+          <div>
+            <label class="form-label">Budget Range *</label>
+            <select name="budget" required class="form-input form-select">
+              <option value="" disabled selected>Select budget</option>
+              <option>Below ₹25,000 / $300</option>
+              <option>₹25,000–₹50,000 / $300–$600</option>
+              <option>₹50,000–₹1,00,000 / $600–$1200</option>
+              <option>Above ₹1,00,000 / $1200+</option>
+            </select>
+          </div>
+        </div>
+        <div class="mb-5"><label class="form-label">Project Requirement *</label><textarea name="requirement" rows="5" required placeholder="Describe your project vision, key features, and target timeline..." class="form-input" style="resize:vertical"></textarea></div>
+        <button type="submit" id="submit-btn" class="btn-primary w-full" style="justify-content:center;font-size:1rem;padding:1.1rem"><span id="btn-text">Submit Inquiry</span><i class="fa-solid fa-paper-plane" id="btn-icon"></i></button>
+        <div id="form-status" style="display:none;margin-top:1rem;padding:1rem 1.25rem;border-radius:12px;text-align:center;font-size:.9rem;font-weight:600"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12" style="border-bottom:1px solid rgba(255,255,255,.04)">
+      <div class="footer-brand">
+        <a href="#home" class="logo-text" style="text-decoration:none"><div class="logo-icon" style="width:38px;height:38px"><div class="logo-icon-inner">F</div></div>ForgeDigital<span style="color:#3b82f6">.</span><span style="color:#a78bfa">Labs</span></a>
+        <p>Crafting enterprise-grade custom websites and web applications with premium design and scalable architecture.</p>
+      </div>
+      <div>
+        <div style="font-size:.75rem;font-weight:700;color:#334155;letter-spacing:.1em;text-transform:uppercase;margin-bottom:1rem">Quick Links</div>
+        <a href="#home" class="footer-link">Home</a>
+        <a href="#about" class="footer-link">About Us</a>
+        <a href="#services" class="footer-link">Services</a>
+        <a href="#process" class="footer-link">Development Process</a>
+        <a href="#inquiry" class="footer-link">Start A Project</a>
+      </div>
+      <div>
+        <div style="font-size:.75rem;font-weight:700;color:#334155;letter-spacing:.1em;text-transform:uppercase;margin-bottom:1rem">Connect With Us</div>
+        <div style="display:flex;flex-direction:column;gap:.6rem">
+          <a href="mailto:foragedigital5@gmail.com" class="contact-chip"><i class="fa-solid fa-envelope" style="color:#a78bfa"></i>foragedigital5@gmail.com</a>
+          <a href="https://wa.me/917042019570" target="_blank" class="contact-chip"><i class="fa-brands fa-whatsapp" style="color:#22c55e"></i>+91 70420 19570</a>
+          <a href="https://linkedin.com" target="_blank" class="contact-chip"><i class="fa-brands fa-linkedin" style="color:#60a5fa"></i>LinkedIn</a>
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-8" style="font-size:.8rem;color:#1e293b">
+      <p>&copy; <span id="year"></span> ForgeDigital.Labs. All rights reserved.</p>
+      <p>Built with <i class="fa-solid fa-heart" style="color:#7c3aed"></i> by ForgeDigital.Labs</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
